@@ -1,0 +1,5 @@
+Step,Rows Before,Rows After,Rows Removed,Note
+1. Remove exact duplicate rows,536500,536500,0,
+5. Drop rows with missing Description,536500,536391,109,
+6. Remove rows with negative UnitPrice (data errors),536391,536388,3,
+12. Final duplicate check (post-cleaning),536388,536388,0,
